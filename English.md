@@ -20,7 +20,12 @@ LED: (+) to BCM pin 17 (physical pin 11) /// (-) to ground (physical pin 9, for 
 > Same LED as sender  
 > Wires  
 > 1 Mohm resistor  
-> LCD circuit (optional) --> LCD 16x2, 10 Kohm potentiometer, 220 ohm resistor, wires, breadboard  
+> LCD circuit (optional):
+> - LCD 16x2  
+> - 10 Kohm potentiometer  
+> - 220 ohm resistor  
+> - wires  
+> - breadboard  
  
 ### Circuit
 LED: (+) to pin A0 /// (-) to ground
