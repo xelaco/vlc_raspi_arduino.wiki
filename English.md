@@ -1,6 +1,7 @@
 # Welcome to the vlc_raspi_arduino wiki!  
 
 ## Sender  
+The sender is a Raspberry Pi with an input device (keyboard, for instance).  
 ### Requirements for the sender
 > Raspberry Pi  
 > Same LED as receiver  
@@ -20,7 +21,7 @@ LED: (+) to BCM pin 17 (physical pin 11) /// (-) to ground (physical pin 9, for 
 > Same LED as sender  
 > Wires  
 > 1 Mohm resistor  
-> LCD circuit (optional):
+> LCD circuit:
 > - LCD 16x2  
 > - 10 Kohm potentiometer  
 > - 220 ohm resistor  
@@ -28,9 +29,8 @@ LED: (+) to BCM pin 17 (physical pin 11) /// (-) to ground (physical pin 9, for 
 > - breadboard  
  
 ### Circuit
-LED: (+) to pin A0 /// (-) to ground
-Resistor : in parallel with the LED
-LCD circuit (optional): see Arduino official documentation
-
+LED: (+) to pin A0 /// (-) to ground  
+Resistor : in parallel with the LED  
+LCD circuit: see Arduino official documentation to have a diagram
 
 _xelaco 2018_
