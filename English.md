@@ -24,7 +24,7 @@ LED: (+) to BCM pin 17 (physical pin 11) /// (-) to ground (physical pin 9, for 
 
 
 ## Receiver
-The receiver is a Arduino with a LCD (16x2).  
+The receiver is a Arduino with a LCD (16x2 pixels).  
 
 ### Requirements for the receiver  
 > Arduino  
