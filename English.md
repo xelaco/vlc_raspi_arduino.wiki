@@ -26,7 +26,7 @@ To execute the program:
 `./a.out`
 
 ## Receiver
-The receiver is a Arduino with a LCD (16x2 pixels).  
+The receiver is a Arduino with a LCD (16x2 caracters).  
 
 ### Requirements for the receiver  
 > Arduino  
