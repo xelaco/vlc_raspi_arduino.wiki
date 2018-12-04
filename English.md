@@ -21,7 +21,7 @@ LED: (+) to BCM pin 17 (physical pin 11) /// (-) to ground (physical pin 9, for 
 
 ### Compilation command  
 First, you need to compile the sender's program on a Raspberry Pi. This command must be executed in the directory where "sender.c" is stocked!  
-`gcc -Wall sender.c -lwiringPi`
+`gcc -Wall sender.c -lwiringPi`  
 To execute the program:  
 `./a.out`
 
@@ -42,7 +42,7 @@ The receiver is a Arduino with a LCD (16x2 pixels).
  
 ### Circuit
 LED: (+) to pin A0 /// (-) to ground  
-Resistor : in parallel with the LED  
+Resistor 1 Mohm: in parallel with the LED  
 LCD circuit: see Arduino official documentation to have a diagram  
 
 <img src="https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_130715.jpg" alt="Arduino circuit" width="600"/>
