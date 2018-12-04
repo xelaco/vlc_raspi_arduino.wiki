@@ -11,7 +11,7 @@ L'émetteur est un Raspberry Pi avec un clavier.
 > Raspberry Pi  
 > Le même type de LED que le récepteur  
 > Fils  
-> "wiringpi" (allez sur wiringpi.com s'il le programme ne peut pas être compilé)  
+> "wiringpi" (allez sur wiringpi.com si le programme ne peut pas être compilé)  
 
 ### Circuit  
 LED: (+) branché sur BCM pin 17 (pin physique 11) /// (-) branché sur un des ground (pin physique 9, par exemple)  
@@ -41,13 +41,13 @@ Le récepteur est une Arduino avec un écran LCD (caractères).
  
 ### Circuit  
 LED: (+) branché sur pin A0 /// (-) branché sur ground  
-Resistance 1 Mohm: en parallèle avec la LED  
+Résistance 1 Mohm: en parallèle avec la LED  
 Circuit du LCD : diagramme sur le site officiel d'Arduino  
 
 <img src="https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_130715.jpg" alt="Circuit de l'Arduino" width="600"/>
 
 ## LEDs  
-Les LEDs doivent être très proches (il doit être possible d'augmenter la distance en utilisant des LEDs plus puissantes) et alignés.  
+Les LEDs doivent être très proches (il devrait être possible d'augmenter la distance en utilisant des LEDs plus puissantes) et alignés.  
 
 <img src="https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_130737.jpg" alt="Photo des LEDs" width="600"/>
 
