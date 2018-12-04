@@ -20,8 +20,10 @@ LED: (+) to BCM pin 17 (physical pin 11) /// (-) to ground (physical pin 9, for 
 <img src="https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_130659.jpg" alt="Raspberry Pi GPIO" width="600"/>
 
 ### Compilation command  
+First, you need to compile the sender's program on a Raspberry Pi. This command must be executed in the directory where "sender.c" is stocked!  
 `gcc -Wall sender.c -lwiringPi`
-
+To execute the program:  
+`./a.out`
 
 ## Receiver
 The receiver is a Arduino with a LCD (16x2 pixels).  
@@ -43,11 +45,11 @@ LED: (+) to pin A0 /// (-) to ground
 Resistor : in parallel with the LED  
 LCD circuit: see Arduino official documentation to have a diagram  
 
-![Arduino circuit](https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_130715.jpg) 
+<img src="https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_130715.jpg" alt="Arduino circuit" width="600"/>
 
 ## LEDs
 The LEDs must be very near (it should be possible to increase distance using more powerful LEDs) and aligned.
 
-![LEDs  photos](https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_130737.jpg) 
+<img src="https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_130737.jpg" alt="LEDs  photos" width="600"/>
 
 _xelaco 2018_
