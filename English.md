@@ -1,4 +1,6 @@
 # Welcome to the vlc_raspi_arduino wiki!  
+This project is designed to make a Raspberry Pi and an Arduino to communicate by means of two LEDs.  
+This is a one-way communication because the two circuit are not the same.  
 
 ## Sender  
 The sender is a Raspberry Pi with an input device (keyboard, for instance).  
