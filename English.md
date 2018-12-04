@@ -3,8 +3,7 @@ This project is designed to make a Raspberry Pi and an Arduino communicate by me
 A LED can make light, however, it can also act as a photoresistor, but it can only receive light of the color it can produce. So the LEDs must be strictly identical. It is interesting because you do not need to add a filter to prevent other lights to influence the signal.  
 This is a one-way communication because the two circuits are not the same. 
 
-<img src="https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_134115.jpg" alt="Big picture" width="800"/>
-![Big picture](https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_134115.jpg)   
+<img src="https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_134115.jpg" alt="Big picture" width="600"/>
 
 ## Sender  
 The sender is a Raspberry Pi with an input device (keyboard, for instance).  
@@ -18,7 +17,7 @@ The sender is a Raspberry Pi with an input device (keyboard, for instance).
 ### Circuit  
 LED: (+) to BCM pin 17 (physical pin 11) /// (-) to ground (physical pin 9, for example)  
 
-![Raspberry Pi GPIO](https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_130659.jpg) 
+<img src="https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_130659.jpg" alt="Raspberry Pi GPIO" width="600"/>
 
 ### Compilation command  
 `gcc -Wall sender.c -lwiringPi`
