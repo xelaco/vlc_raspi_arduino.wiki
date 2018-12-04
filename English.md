@@ -37,8 +37,8 @@ The receiver is a Arduino with a LCD (16x2 characters).
 > - LCD 16x2  
 > - 10 Kohm potentiometer  
 > - 220 ohm resistor  
-> - wires  
-> - breadboard  
+> - Wires  
+> - Breadboard  
  
 ### Circuit
 LED: (+) to pin A0 /// (-) to ground  
