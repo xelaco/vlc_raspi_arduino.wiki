@@ -50,6 +50,6 @@ LCD circuit: see Arduino official documentation to have a diagram
 ## LEDs
 The LEDs must be very near (it should be possible to increase distance using more powerful LEDs) and aligned.
 
-<img src="https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_130737.jpg" alt="LEDs  photos" width="600"/>
+<img src="https://github.com/xelaco/vlc_raspi_arduino/blob/master/img/20181203_130737.jpg" alt="LEDs  photo" width="600"/>
 
 _xelaco 2018_
